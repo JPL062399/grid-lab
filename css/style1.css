@@ -1,0 +1,97 @@
+:root{
+  --bg:white;       
+  --panel: white;    
+  --card: white;  
+  --ink: black;
+  --gray: gray;
+  --divider: white;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body{
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+        "PingFang SC","Hiragino Sans GB","Microsoft Yahei", sans-serif;
+}
+
+.hero{
+  background: var(--panel);
+  padding: 64px 24px 40px;
+  display: grid;
+  row-gap: 14px;
+  justify-items: center;   
+  text-align: center;
+}
+.hero h1{
+  margin: 0;
+  font-size: clamp(22px, 3.6vw, 34px);
+  font-weight: 700;
+}
+.hero .sub{
+  margin: 0;
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.features{
+  padding: 40px 24px 72px;
+}
+
+.cards{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px){
+  .cards{ grid-template-columns: repeat(2, minmax(260px, 1fr)); }
+}
+@media (min-width: 1024px){
+  .cards{ grid-template-columns: repeat(4, minmax(240px, 1fr)); }
+}
+
+.card{
+  background: var(--card);
+  border: 1px solid var(--divider);
+  box-shadow: 0 1px 0 rgba(0,0,0,.03);
+  display: grid;
+  grid-template-rows: 220px auto;  /* 上图下文 */
+}
+
+.media{
+  background: #000;
+  position: relative;
+
+  display: grid;
+  place-items: center;
+}
+.media::before{
+  content: "";
+  width: 60px; height: 60px;
+  background: #fff;
+  border-radius: 10px;
+  display: block;
+}
+
+.meta{
+  display: grid;
+  row-gap: 16px;
+  padding: 18px 20px 22px;
+  border-top: 1px solid var(--divider);
+}
+.meta h3{
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+.more{
+  text-decoration: none;
+  color: var(--gray);
+  font-size: 14px;
+}
+.more:hover{ text-decoration: underline; }
