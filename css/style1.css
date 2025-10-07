@@ -60,7 +60,7 @@ body{
   border: 1px solid var(--divider);
   box-shadow: 0 1px 0 rgba(0,0,0,.03);
   display: grid;
-  grid-template-rows: 220px auto;  /* 上图下文 */
+  grid-template-rows: 220px auto; 
 }
 
 .media{
